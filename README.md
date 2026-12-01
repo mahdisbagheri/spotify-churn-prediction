@@ -37,3 +37,16 @@ Place `spotify_churn_dataset.csv` alongside the notebook. The source CSV is not 
 ## Limitations
 
 Undersampling was performed before splitting, so the test set does not reflect original churn prevalence. A production evaluation should resample training data only and retain the natural test distribution.
+
+## Recorded results visualization
+
+![Recorded experiment comparison](figures/recorded_results.svg)
+
+## Validation checks
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+The tests check notebook syntax and selected numerical/model behavior without retraining on the full dataset.

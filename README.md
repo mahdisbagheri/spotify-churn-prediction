@@ -1,10 +1,10 @@
 # Spotify Customer Churn Prediction
 
-Exploratory binary classification of customer churn using Perceptron and Adaline models implemented in NumPy, with a complete data preparation and evaluation workflow.
+Exploratory binary classification of customer churn using Perceptron and Adaline models implemented in NumPy.
 
 ## Dataset
 
-The supplied CSV contains 8,000 observations and 12 columns, with listening behavior, subscription and demographic features. The binary target is `is_churned`. No missing values or duplicate rows were recorded.
+The supplied CSV contains 8,000 observations and 12 columns, including a binary churn target. No missing values or duplicate rows were recorded.
 
 ## Pipeline
 
@@ -15,7 +15,7 @@ The supplied CSV contains 8,000 observations and 12 columns, with listening beha
 5. Fit StandardScaler on training data only.
 6. Train Perceptron and Adaline with bipolar labels, LR 0.1 and a 100-epoch cap.
 
-## Recorded test results
+## Experimental results
 
 | Model | Accuracy | Precision | Recall | F1 |
 |---|---:|---:|---:|---:|

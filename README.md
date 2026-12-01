@@ -50,3 +50,7 @@ python -m pytest -q
 ```
 
 The tests check notebook syntax and selected numerical/model behavior without retraining on the full dataset.
+
+### Dataset location
+
+The standard data directory is `data/`. Set `PROJECT_DATA_DIR` to override it. The original dataset location remains supported for backward compatibility. Run from the repository root.
